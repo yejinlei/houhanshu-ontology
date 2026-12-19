@@ -24,10 +24,6 @@ window.SITE = {
     [
       "liezhuan",
       "列传"
-    ],
-    [
-      "juan",
-      "卷"
     ]
   ],
   "chapterWord": "篇",
